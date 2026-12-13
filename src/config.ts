@@ -62,15 +62,15 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "Avdol",
-	bio: "Offensive Security Consultant",
+	name: "Znikr Abdellah",
+	bio: "Offensive Security Consultant | Security Analyst",
 	links: [
 		{
 			name: "Linkedin",
 			icon: "fa6-brands:linkedin", // Visit https://icones.js.org/ for icon codes
 			// You will need to install the corresponding icon set if it's not already included
 			// `pnpm add @iconify-json/<icon-set-name>`
-			url: "https://www.linkedin.com/in/", // TODO: replace with Yulus's LinkedIn URL
+			url: "https://www.linkedin.com/in/znikr-a-7449ba304/", // TODO: replace with Yulus's LinkedIn URL
 		},
 		{
 			name: "YesWeHack",
