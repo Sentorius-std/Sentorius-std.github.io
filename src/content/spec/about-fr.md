@@ -2,7 +2,7 @@
 
 [English version](/about/)
 
-Je suis **Sent@rius**, Consultant en Sécurité Offensive spécialisé dans les chemins d'attaque Active Directory, la sécurité des applications web et l'émulation d'adversaire. Ce site est à la fois un portfolio et un journal de travail : rapports de tests d'intrusion structurés, découvertes de bug bounty, et outils open source que je développe pour appuyer ce travail.
+Je suis **Avdol**, Consultant en Sécurité Offensive spécialisé dans les chemins d'attaque Active Directory, la sécurité des applications web et l'émulation d'adversaire. Ce site est à la fois un portfolio et un journal de travail : rapports de tests d'intrusion structurés, découvertes de bug bounty, et outils open source que je développe pour appuyer ce travail.
 
 Je détiens les certifications **CPTS**, **CRTO** et **CRTA**, et je pratique activement le bug bounty sur **YesWeHack** sous le pseudonyme [Sentorius](https://yeswehack.com/hunters/sentorius#latest-hacktivity). Le détail de mes certifications est disponible sur la page [Certifications](/certifications/).
 
